@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Springs Köln GmbH – Online Anamnese</title>
+  <style>
+    body {font-family: Arial; background:#f5f7fa; margin:0;}
+    .container {max-width:700px; margin:auto; padding:40px 20px;}
+    h1 {text-align:center;}
+    .card {background:white; padding:30px; border-radius:12px; box-shadow:0 10px 20px rgba(0,0,0,0.05);} 
+    input, textarea {width:100%; padding:10px; margin-top:5px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px;}
+    .btn {background:#2563eb; color:white; padding:15px; border:none; border-radius:10px; width:100%; font-size:16px; cursor:pointer;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Springs Köln GmbH</h1>
+    <p style="text-align:center; color:#666">Online Anamneseformular</p>
+
+    <div class="card">
+      <form action="mailto:AW@springs-koeln.de" method="post" enctype="text/plain">
+
+        <label>Name *</label>
+        <input type="text" name="Name" required />
+
+        <label>Geburtsdatum *</label>
+        <input type="date" name="Geburtsdatum" required />
+
+        <label>Hauptproblem / Beschwerden</label>
+        <textarea name="Beschwerden" rows="4"></textarea>
+
+        <label>Weitere Erkrankungen</label>
+        <textarea name="Erkrankungen" rows="3"></textarea>
+
+        <label>Medikamente</label>
+        <textarea name="Medikamente" rows="3"></textarea>
+
+        <label>Nachtschweiß</label>
+        <select name="Nachtschweiss">
+          <option>Nein</option>
+          <option>Ja</option>
+        </select>
+
+        <label>Fieber</label>
+        <select name="Fieber">
+          <option>Nein</option>
+          <option>Ja</option>
+        </select>
+
+        <button class="btn" type="submit">Anamnese absenden</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
